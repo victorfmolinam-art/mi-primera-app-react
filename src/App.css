@@ -1,0 +1,28 @@
+.light {
+  background-color: #f2f2f2;
+  color: #222;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.dark {
+  background-color: #121212;
+  color: #f2f2f2;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+button {
+  padding: 0.7rem 1.2rem;
+  font-size: 16px;
+}
+
+.light h1,
+.light p {
+  color: #222;
+}
+
+.dark h1,
+.dark p {
+  color: #f2f2f2;
+}
